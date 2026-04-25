@@ -1,0 +1,5 @@
+Total alerts: 4
+[HIGH] Suspicious PowerShell from 10.0.0.5 | MITRE T1059.001
+[HIGH] Possible Malicious Script Execution from 10.0.0.8 | MITRE T1059.001
+[MEDIUM] Possible Privilege Escalation from 10.0.0.9 | MITRE T1068
+[HIGH] Brute Force Login Attempt from 192.168.1.25 | MITRE T1110
