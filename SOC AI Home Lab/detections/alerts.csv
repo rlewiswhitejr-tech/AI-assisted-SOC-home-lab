@@ -1,0 +1,5 @@
+severity,alert,source_ip,mitre,evidence
+HIGH,Suspicious PowerShell,10.0.0.5,T1059.001,2026-04-25 09:15:22 powershell.exe -enc SQBFAFgA from 10.0.0.5
+HIGH,Possible Malicious Script Execution,10.0.0.8,T1059.001,2026-04-25 10:22:19 Invoke-Expression DownloadString detected from 10.0.0.8
+MEDIUM,Possible Privilege Escalation,10.0.0.9,T1068,2026-04-25 11:33:30 4672 special privileges assigned from 10.0.0.9 user=backupadmin
+HIGH,Brute Force Login Attempt,192.168.1.25,T1110,5 failed login attempts from 192.168.1.25

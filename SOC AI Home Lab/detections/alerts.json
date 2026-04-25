@@ -1,0 +1,30 @@
+[
+    {
+        "severity": "HIGH",
+        "alert": "Suspicious PowerShell",
+        "source_ip": "10.0.0.5",
+        "mitre": "T1059.001",
+        "evidence": "2026-04-25 09:15:22 powershell.exe -enc SQBFAFgA from 10.0.0.5"
+    },
+    {
+        "severity": "HIGH",
+        "alert": "Possible Malicious Script Execution",
+        "source_ip": "10.0.0.8",
+        "mitre": "T1059.001",
+        "evidence": "2026-04-25 10:22:19 Invoke-Expression DownloadString detected from 10.0.0.8"
+    },
+    {
+        "severity": "MEDIUM",
+        "alert": "Possible Privilege Escalation",
+        "source_ip": "10.0.0.9",
+        "mitre": "T1068",
+        "evidence": "2026-04-25 11:33:30 4672 special privileges assigned from 10.0.0.9 user=backupadmin"
+    },
+    {
+        "severity": "HIGH",
+        "alert": "Brute Force Login Attempt",
+        "source_ip": "192.168.1.25",
+        "mitre": "T1110",
+        "evidence": "5 failed login attempts from 192.168.1.25"
+    }
+]
